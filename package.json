@@ -1,0 +1,13 @@
+{
+  "name": "truestate-project",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Full stack assignment backend + frontend runner",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.1"
+  }
+}
+
